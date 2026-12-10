@@ -1,5 +1,5 @@
-## Name: ann dominic m
-## Reg No : 212224080005
+## Name: Aravindh R
+## Reg No : 212225080007
 # Aim:
 To measure energy using Single Phase Energy Meter
 
